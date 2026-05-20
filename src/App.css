@@ -1,0 +1,14 @@
+.App {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.title {
+  font-family: "Viga", sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  margin: 0;
+  text-align: center;
+}
