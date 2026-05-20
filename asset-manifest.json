@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/hooks-practice/static/css/main.810a7a2c.css",
+    "main.js": "/hooks-practice/static/js/main.aec33778.js",
+    "index.html": "/hooks-practice/index.html",
+    "main.810a7a2c.css.map": "/hooks-practice/static/css/main.810a7a2c.css.map",
+    "main.aec33778.js.map": "/hooks-practice/static/js/main.aec33778.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.810a7a2c.css",
+    "static/js/main.aec33778.js"
+  ]
+}
